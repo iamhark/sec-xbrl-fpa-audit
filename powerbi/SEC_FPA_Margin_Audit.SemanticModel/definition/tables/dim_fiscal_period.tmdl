@@ -1,0 +1,57 @@
+table dim_fiscal_period
+	lineageTag: c41e70b1-8716-4c3c-a5d9-ea31ec9a9d86
+	dataCategory: Time
+
+	column period_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a31101f-ad8d-49ba-94ba-f1ec06941d92
+		summarizeBy: none
+		sourceColumn: period_key
+
+	column calendarized_fy
+		dataType: int64
+		formatString: 0
+		lineageTag: 62cfd1be-630d-4fa4-a6a3-be44437baf58
+		summarizeBy: none
+		sourceColumn: calendarized_fy
+
+	column fy_label
+		dataType: string
+		lineageTag: 6c784c18-9af0-4359-89a4-12c10a94c480
+		summarizeBy: none
+		sourceColumn: fy_label
+		sortByColumn: calendarized_fy
+
+	column period_anchor_date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: f7c4f525-4c73-4479-bd77-615d3afe8073
+		summarizeBy: none
+		sourceColumn: period_anchor_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column in_analysis_window
+		dataType: boolean
+		lineageTag: e1b8e655-8d68-4263-92db-a022787e4de0
+		summarizeBy: none
+		sourceColumn: in_analysis_window
+
+	partition dim_fiscal_period = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/dim_fiscal_period.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Typed = Table.TransformColumnTypes(Headers, {
+						{"period_key", Int64.Type},
+						{"calendarized_fy", Int64.Type},
+						{"fy_label", type text},
+						{"period_anchor_date", type date},
+						{"in_analysis_window", type logical}
+					}, "en-US")
+				in
+					Typed
+

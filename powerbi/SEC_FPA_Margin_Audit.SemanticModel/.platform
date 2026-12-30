@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SEC XBRL Corporate FP&A & Margin Variance Audit"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "aada2336-e710-5005-acc2-97bb3afe0ed6"
+  }
+}

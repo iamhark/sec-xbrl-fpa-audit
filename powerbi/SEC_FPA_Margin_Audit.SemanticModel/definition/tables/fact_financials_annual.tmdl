@@ -1,0 +1,264 @@
+table fact_financials_annual
+	lineageTag: 750548e8-6568-4355-947b-020944a51d52
+
+	measure 'Total Revenue ($M)' = CALCULATE(SUM(fact_financials_annual[revenue_m]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: #,##0.00
+		lineageTag: de43b0c1-148b-41e1-85ce-d1dc18b5ade9
+
+	measure 'Total Gross Profit ($M)' = CALCULATE(SUM(fact_financials_annual[gross_profit_m]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: #,##0.00
+		lineageTag: a5853c03-f9df-4739-ad56-a25be6faf588
+
+	measure 'Total EBITDA ($M)' = CALCULATE(SUM(fact_financials_annual[ebitda_m]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: #,##0.00
+		lineageTag: 928cd9ad-d308-4504-9ed0-8d2df18dc7ad
+
+	measure 'Total FCF ($M)' = CALCULATE(SUM(fact_financials_annual[fcf_m]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: #,##0.00
+		lineageTag: ac49e761-ba90-4991-ba10-246ec9687741
+
+	measure 'Gross Margin %' = DIVIDE([Total Gross Profit ($M)], [Total Revenue ($M)]) * 100
+		formatString: 0.00
+		lineageTag: 42e9c713-8338-4836-9f17-48bebf23300a
+
+	measure 'EBITDA Margin %' = DIVIDE([Total EBITDA ($M)], [Total Revenue ($M)]) * 100
+		formatString: 0.00
+		lineageTag: f402ffb8-f84a-4c5f-aa55-34c41d4cf4fb
+
+	measure 'FCF Conversion %' = DIVIDE([Total FCF ($M)], [Total EBITDA ($M)]) * 100
+		formatString: 0.00
+		lineageTag: 388a4356-e473-4d16-83a3-8b41b7862339
+
+	measure 'Gross Margin YoY (bps)' = CALCULATE(AVERAGE(fact_financials_annual[gm_yoy_bps]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: +#,##0.0;(#,##0.0);0.0
+		lineageTag: 176ec70f-c10f-49e6-8f56-a06713450fc1
+
+	measure 'EBITDA Margin YoY (bps)' = CALCULATE(AVERAGE(fact_financials_annual[ebitda_margin_yoy_bps]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: +#,##0.0;(#,##0.0);0.0
+		lineageTag: 5251d4fb-cfde-48a1-a00f-f9eabd4a4d52
+
+	measure 'Avg CCC (Days)' = CALCULATE(AVERAGE(fact_financials_annual[ccc_days]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: 0.00
+		lineageTag: ddf7f895-dcf2-4aae-a39f-5a7586c4db45
+
+	measure 'Avg DSO (Days)' = CALCULATE(AVERAGE(fact_financials_annual[dso_days]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: 0.00
+		lineageTag: b68718d0-a330-444b-901c-fe38f255029f
+
+	measure 'Avg DIO (Days)' = CALCULATE(AVERAGE(fact_financials_annual[dio_days]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: 0.00
+		lineageTag: abf4a4c7-0808-4438-88e3-9d651ee127d9
+
+	measure 'Avg DPO (Days)' = CALCULATE(AVERAGE(fact_financials_annual[dpo_days]), fact_financials_annual[in_analysis_window] = TRUE())
+		formatString: 0.00
+		lineageTag: 8fb6978f-c309-47e7-8323-12555ace10b1
+
+	column period_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 75afc46a-6b20-479a-9031-98c529975755
+		summarizeBy: none
+		sourceColumn: period_key
+
+	column ticker
+		dataType: string
+		lineageTag: c1d9a190-1bbc-457e-9e66-9e095190d242
+		summarizeBy: none
+		sourceColumn: ticker
+
+	column calendarized_fy
+		dataType: int64
+		formatString: 0
+		lineageTag: 34ad622e-34b4-4f78-830d-be62c6007e32
+		summarizeBy: none
+		sourceColumn: calendarized_fy
+
+	column period_end_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 61a54f6d-616f-49bc-a51c-42e495038e3f
+		summarizeBy: none
+		sourceColumn: period_end_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column adsh
+		dataType: string
+		lineageTag: 0627880a-e4c7-483e-a656-4ef50cc86e50
+		summarizeBy: none
+		sourceColumn: adsh
+
+	column in_analysis_window
+		dataType: boolean
+		lineageTag: 9b332736-ea04-4c72-a93b-74f06018b90b
+		summarizeBy: none
+		sourceColumn: in_analysis_window
+
+	column revenue_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 4d4f9087-1b03-41e2-ba72-f478b5dfe307
+		summarizeBy: none
+		sourceColumn: revenue_m
+
+	column cogs_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: b1a0b49c-d0f6-46ba-9da5-dbe76383d166
+		summarizeBy: none
+		sourceColumn: cogs_m
+
+	column gross_profit_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 54ebff29-bd50-4b73-ac19-3f918174b569
+		summarizeBy: none
+		sourceColumn: gross_profit_m
+
+	column opex_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 88a27702-6ac8-42f9-b1de-432716872475
+		summarizeBy: none
+		sourceColumn: opex_m
+
+	column ebit_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: f70e7976-65c9-4d72-b92f-08dfdf57a808
+		summarizeBy: none
+		sourceColumn: ebit_m
+
+	column da_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: e20654ff-ba54-4912-93d0-dcc86ed7d5bf
+		summarizeBy: none
+		sourceColumn: da_m
+
+	column ebitda_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 3131fbbb-6950-476e-b637-09b83cd5e08f
+		summarizeBy: none
+		sourceColumn: ebitda_m
+
+	column net_income_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 811cfcdf-dcd1-4527-abd7-11b3a9b6493d
+		summarizeBy: none
+		sourceColumn: net_income_m
+
+	column cfo_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: d23c1d3b-9da5-445f-a7ba-a719a5552a1b
+		summarizeBy: none
+		sourceColumn: cfo_m
+
+	column capex_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 6390e6c7-8568-493a-8c4c-76e5ac854126
+		summarizeBy: none
+		sourceColumn: capex_m
+
+	column fcf_m
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: 9e3f93ea-6956-46d8-b4df-911f064f0103
+		summarizeBy: none
+		sourceColumn: fcf_m
+
+	column gm_yoy_bps
+		dataType: double
+		formatString: +#,##0.0;(#,##0.0);0.0
+		lineageTag: acf1ec59-da05-40fc-b742-e50c840ec639
+		summarizeBy: none
+		sourceColumn: gm_yoy_bps
+
+	column opex_leverage_yoy_bps
+		dataType: double
+		formatString: +#,##0.0;(#,##0.0);0.0
+		lineageTag: d775c81a-2aca-4e92-b5ff-4b3aeff085dc
+		summarizeBy: none
+		sourceColumn: opex_leverage_yoy_bps
+
+	column ebitda_margin_yoy_bps
+		dataType: double
+		formatString: +#,##0.0;(#,##0.0);0.0
+		lineageTag: 1a70e58d-64a1-4a5d-8587-82f9498cc555
+		summarizeBy: none
+		sourceColumn: ebitda_margin_yoy_bps
+
+	column dso_days
+		dataType: double
+		formatString: 0.00
+		lineageTag: c3474e4d-61e5-47d2-b787-2dce44d8661c
+		summarizeBy: none
+		sourceColumn: dso_days
+
+	column dio_days
+		dataType: double
+		formatString: 0.00
+		lineageTag: 933c858b-e28e-4300-afd4-fee988f29405
+		summarizeBy: none
+		sourceColumn: dio_days
+
+	column dpo_days
+		dataType: double
+		formatString: 0.00
+		lineageTag: b484fe1e-89aa-46e1-944c-b3e07ed7e372
+		summarizeBy: none
+		sourceColumn: dpo_days
+
+	column ccc_days
+		dataType: double
+		formatString: 0.00
+		lineageTag: e4e07ee3-8210-495f-ba20-368851cf7a54
+		summarizeBy: none
+		sourceColumn: ccc_days
+
+	partition fact_financials_annual = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/fact_financials_annual.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {
+						"period_key", "ticker", "calendarized_fy", "period_end_date", "adsh", "in_analysis_window",
+						"revenue_m", "cogs_m", "gross_profit_m", "opex_m", "ebit_m", "da_m", "ebitda_m",
+						"net_income_m", "cfo_m", "capex_m", "fcf_m",
+						"gm_yoy_bps", "opex_leverage_yoy_bps", "ebitda_margin_yoy_bps",
+						"dso_days", "dio_days", "dpo_days", "ccc_days"
+					}),
+					Typed = Table.TransformColumnTypes(Selected, {
+						{"period_key", Int64.Type},
+						{"ticker", type text},
+						{"calendarized_fy", Int64.Type},
+						{"period_end_date", type date},
+						{"adsh", type text},
+						{"in_analysis_window", type logical},
+						{"revenue_m", type number},
+						{"cogs_m", type number},
+						{"gross_profit_m", type number},
+						{"opex_m", type number},
+						{"ebit_m", type number},
+						{"da_m", type number},
+						{"ebitda_m", type number},
+						{"net_income_m", type number},
+						{"cfo_m", type number},
+						{"capex_m", type number},
+						{"fcf_m", type number},
+						{"gm_yoy_bps", type number},
+						{"opex_leverage_yoy_bps", type number},
+						{"ebitda_margin_yoy_bps", type number},
+						{"dso_days", type number},
+						{"dio_days", type number},
+						{"dpo_days", type number},
+						{"ccc_days", type number}
+					}, "en-US")
+				in
+					Typed
+

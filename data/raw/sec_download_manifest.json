@@ -1,0 +1,199 @@
+{
+  "source": "SEC EDGAR Financial Statement Data Sets (DERA)",
+  "quarters": [
+    "2021q1",
+    "2021q2",
+    "2021q3",
+    "2021q4",
+    "2022q1",
+    "2022q2",
+    "2022q3",
+    "2022q4",
+    "2023q1",
+    "2023q2",
+    "2023q3",
+    "2023q4",
+    "2024q1",
+    "2024q2",
+    "2024q3",
+    "2024q4",
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2",
+    "2026q3"
+  ],
+  "quarter_count": 23,
+  "total_zip_bytes": 2362945598,
+  "generated_utc": "2026-12-25T10:02:29Z",
+  "files": {
+    "company_tickers.json": {
+      "url": "https://www.sec.gov/files/company_tickers.json",
+      "bytes": 789602,
+      "sha256": "8C18221870BF9B55A6C2492F01BE1DD6213A0F4CD42C94E602AC38DAEA103879"
+    },
+    "2021q1.zip": {
+      "quarter": "2021q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q1.zip",
+      "bytes": 97900752,
+      "sha256": "6A776A9FA3D974476101EFA9A4BFC531B7CDC2763ABD45A6F70DD240A223843B",
+      "sha256_prefix16": "6A776A9FA3D97447"
+    },
+    "2021q2.zip": {
+      "quarter": "2021q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q2.zip",
+      "bytes": 90864175,
+      "sha256": "528B91432896EBA74661C20481EDB327809F3A0BF00E01D81821FE8E6078BC33",
+      "sha256_prefix16": "528B91432896EBA7"
+    },
+    "2021q3.zip": {
+      "quarter": "2021q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q3.zip",
+      "bytes": 97252395,
+      "sha256": "0FAE2CEB149C0FE7E83B35B19157F910C864DEE7E25D5ECF8B93DC42EE261B99",
+      "sha256_prefix16": "0FAE2CEB149C0FE7"
+    },
+    "2021q4.zip": {
+      "quarter": "2021q4",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q4.zip",
+      "bytes": 102642081,
+      "sha256": "30D21449C0488E71DFB88BA8F85644A0E72194864E95111B3C1C120B3514C594",
+      "sha256_prefix16": "30D21449C0488E71"
+    },
+    "2022q1.zip": {
+      "quarter": "2022q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2022q1.zip",
+      "bytes": 103669919,
+      "sha256": "2EBEEF77727A383F878BC28FF22498FD292A8DBAB04216877B4B130CA00C1520",
+      "sha256_prefix16": "2EBEEF77727A383F"
+    },
+    "2022q2.zip": {
+      "quarter": "2022q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2022q2.zip",
+      "bytes": 97089251,
+      "sha256": "8939A4CAFEABF7C94BDE48BE0E8C444F6332E4A9663698A89242EDDD1036D27E",
+      "sha256_prefix16": "8939A4CAFEABF7C9"
+    },
+    "2022q3.zip": {
+      "quarter": "2022q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2022q3.zip",
+      "bytes": 97589396,
+      "sha256": "4BBFDC953177ACF1A430A9F0A624DD8244BC81292D42872107D0446D06167C26",
+      "sha256_prefix16": "4BBFDC953177ACF1"
+    },
+    "2022q4.zip": {
+      "quarter": "2022q4",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2022q4.zip",
+      "bytes": 111091525,
+      "sha256": "83BDC7A9545479EB64D118688C888BA8E7554EBC774F3AB8A8B0CC1DECB87F28",
+      "sha256_prefix16": "83BDC7A9545479EB"
+    },
+    "2023q1.zip": {
+      "quarter": "2023q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2023q1.zip",
+      "bytes": 113974946,
+      "sha256": "479638C1BE4088FA2AE42D2947468913EAFF5AD0F093C412BA4340AF8A8F791E",
+      "sha256_prefix16": "479638C1BE4088FA"
+    },
+    "2023q2.zip": {
+      "quarter": "2023q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2023q2.zip",
+      "bytes": 116914392,
+      "sha256": "F028F1E8D24313E7619AA87C7C683A459452E7E81A8E5BA72D7CE39DDF62BDA9",
+      "sha256_prefix16": "F028F1E8D24313E7"
+    },
+    "2023q3.zip": {
+      "quarter": "2023q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2023q3.zip",
+      "bytes": 117776944,
+      "sha256": "F075D721DDE4393DABD49C1746578294ADA4665EC29C85C2B3184F44F6F09187",
+      "sha256_prefix16": "F075D721DDE4393D"
+    },
+    "2023q4.zip": {
+      "quarter": "2023q4",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2023q4.zip",
+      "bytes": 120272357,
+      "sha256": "AD23C5505E59B7305E16BFEBB8BB839476689330B85A3E1CE216F809B18D1521",
+      "sha256_prefix16": "AD23C5505E59B730"
+    },
+    "2024q1.zip": {
+      "quarter": "2024q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2024q1.zip",
+      "bytes": 124336804,
+      "sha256": "94C7894B00903F8FF7186C4250BA1C1DAA1BDE8B3A0B26FAE68F72608B2FFC9B",
+      "sha256_prefix16": "94C7894B00903F8F"
+    },
+    "2024q2.zip": {
+      "quarter": "2024q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2024q2.zip",
+      "bytes": 119119954,
+      "sha256": "698796E9F0946501D3DC74E7696A6C8C71CF32B66026E053722A784236B37761",
+      "sha256_prefix16": "698796E9F0946501"
+    },
+    "2024q3.zip": {
+      "quarter": "2024q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2024q3.zip",
+      "bytes": 118280418,
+      "sha256": "B1823F2D65189F0D5ECBB1968D683C59DF762129AE1B23BDA0394093A69E0DA9",
+      "sha256_prefix16": "B1823F2D65189F0D"
+    },
+    "2024q4.zip": {
+      "quarter": "2024q4",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2024q4.zip",
+      "bytes": 122932548,
+      "sha256": "9A2CBBAF39C94AA642B33D512F4DEF92B198D3BFD12D2267BCD27ABE55B9902D",
+      "sha256_prefix16": "9A2CBBAF39C94AA6"
+    },
+    "2025q1.zip": {
+      "quarter": "2025q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q1.zip",
+      "bytes": 127765057,
+      "sha256": "4386E7057CC216B6FC729D8F957998ACB831D29BE7B16F6D8ED0F6B1AB74EBA5",
+      "sha256_prefix16": "4386E7057CC216B6"
+    },
+    "2025q2.zip": {
+      "quarter": "2025q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q2.zip",
+      "bytes": 78973768,
+      "sha256": "81BF19BDB5606D5EE0164A8DE8B7E96D5546170E42E59BCBF95B652CA83AC5D7",
+      "sha256_prefix16": "81BF19BDB5606D5E"
+    },
+    "2025q3.zip": {
+      "quarter": "2025q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q3.zip",
+      "bytes": 127842298,
+      "sha256": "EBE25FA74C3655F4738ED9EB144AF3953C3981C80F57D74829FB9AD68B114710",
+      "sha256_prefix16": "EBE25FA74C3655F4"
+    },
+    "2025q4.zip": {
+      "quarter": "2025q4",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2025q4.zip",
+      "bytes": 65830170,
+      "sha256": "2B36AC3850C022CF19EDD882E31C3C453C7666677B9FDD2E1F7748FDB5768C6E",
+      "sha256_prefix16": "2B36AC3850C022CF"
+    },
+    "2026q1.zip": {
+      "quarter": "2026q1",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q1.zip",
+      "bytes": 85259424,
+      "sha256": "D18C01C615DA8F5CD46273B0DACAEEE5B1163F4089171DA0F84153A5F3C362F6",
+      "sha256_prefix16": "D18C01C615DA8F5C"
+    },
+    "2026q2.zip": {
+      "quarter": "2026q2",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q2.zip",
+      "bytes": 60419016,
+      "sha256": "D7C815395CD420CFBE09B29DBAE73A45406C5D0652D5AE1859AE11EA2E22DF77",
+      "sha256_prefix16": "D7C815395CD420CF"
+    },
+    "2026q3.zip": {
+      "quarter": "2026q3",
+      "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2026q3.zip",
+      "bytes": 65148008,
+      "sha256": "B6EBDC56B78526A6423F5B99F6E355AFCB0510E7264324300EE5F0D3BD1BAD21",
+      "sha256_prefix16": "B6EBDC56B78526A6"
+    }
+  }
+}

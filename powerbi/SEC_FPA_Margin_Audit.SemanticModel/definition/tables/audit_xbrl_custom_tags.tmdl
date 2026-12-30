@@ -1,0 +1,78 @@
+table audit_xbrl_custom_tags
+	lineageTag: ae1f7865-6683-413b-bc7b-24999ddcce0a
+
+	measure 'Custom Tag Rate %' = DIVIDE(SUM(audit_xbrl_custom_tags[custom_line_count]), SUM(audit_xbrl_custom_tags[total_line_count])) * 100
+		formatString: 0.00
+		lineageTag: c38d190a-53e9-489d-b533-86b56472e122
+
+	measure 'Total Custom Lines' = SUM(audit_xbrl_custom_tags[custom_line_count])
+		formatString: #,##0
+		lineageTag: c8109103-8c42-4447-979c-c37a79f504e3
+
+	column adsh
+		dataType: string
+		lineageTag: 765b917a-bec7-4130-affc-3d3a352fa1bb
+		summarizeBy: none
+		sourceColumn: adsh
+
+	column ticker
+		dataType: string
+		lineageTag: 1734beb8-d758-42fd-b592-c92add53e8e3
+		summarizeBy: none
+		sourceColumn: ticker
+
+	column calendarized_fy
+		dataType: int64
+		formatString: 0
+		lineageTag: 97923fb3-8dbd-4557-bcbb-a07b104da6e5
+		summarizeBy: none
+		sourceColumn: calendarized_fy
+
+	column period_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 76c8bf96-c9df-4f78-a5b4-755152aedc9d
+		summarizeBy: none
+		sourceColumn: period_key
+
+	column custom_line_count
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 6ee509b5-e8ee-4cdb-88fe-de77642e55bb
+		summarizeBy: none
+		sourceColumn: custom_line_count
+
+	column total_line_count
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 02581888-ba8c-4ed8-9723-c5405d078218
+		summarizeBy: none
+		sourceColumn: total_line_count
+
+	column custom_tag_rate_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 6629a2b4-9d7d-41e4-9535-582f4abb2daa
+		summarizeBy: none
+		sourceColumn: custom_tag_rate_pct
+
+	partition audit_xbrl_custom_tags = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/audit_xbrl_custom_tags.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"adsh", "ticker", "calendarized_fy", "custom_line_count", "total_line_count", "custom_tag_rate_pct"}),
+					Typed = Table.TransformColumnTypes(Selected, {
+						{"adsh", type text},
+						{"ticker", type text},
+						{"calendarized_fy", Int64.Type},
+						{"custom_line_count", Int64.Type},
+						{"total_line_count", Int64.Type},
+						{"custom_tag_rate_pct", type number}
+					}, "en-US"),
+					Filtered = Table.SelectRows(Typed, each [calendarized_fy] >= 2020 and [calendarized_fy] <= 2025),
+					WithKey = Table.AddColumn(Filtered, "period_key", each [calendarized_fy] * 100 + 4, Int64.Type)
+				in
+					WithKey
+

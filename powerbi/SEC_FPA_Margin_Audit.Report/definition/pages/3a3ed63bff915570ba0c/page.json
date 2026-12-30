@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "3a3ed63bff915570ba0c",
+  "displayName": "2. Working Capital & CCC",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

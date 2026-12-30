@@ -1,0 +1,61 @@
+table audit_core_line_tag_coverage
+	lineageTag: be172057-11cc-4381-804d-ccaf3ccacf71
+
+	measure 'Standard Tag Coverage %' = AVERAGE(audit_core_line_tag_coverage[any_std_pct])
+		formatString: 0.0
+		lineageTag: 6892e2c2-61b7-42ed-a9e3-21b44cab65e1
+
+	measure 'Custom or Derived Break %' = AVERAGE(audit_core_line_tag_coverage[custom_or_omitted_break_pct])
+		formatString: 0.0
+		lineageTag: 466d5794-78b6-4bf2-958e-d5f9fdaf3d93
+
+	column line_label
+		dataType: string
+		lineageTag: 621e80fa-bb77-40d6-a994-948a220db784
+		summarizeBy: none
+		sourceColumn: line_label
+
+	column primary_us_gaap_tag
+		dataType: string
+		lineageTag: 1771b3de-f5be-4e63-b77d-fb9be85c3edb
+		summarizeBy: none
+		sourceColumn: primary_us_gaap_tag
+
+	column primary_std_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 2d870860-40dd-4d15-9f01-3f1343d820c4
+		summarizeBy: none
+		sourceColumn: primary_std_pct
+
+	column any_std_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 74eada7e-66d0-4c81-a3a5-9f0331f8b9fe
+		summarizeBy: none
+		sourceColumn: any_std_pct
+
+	column custom_or_omitted_break_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 77506133-00e8-424a-8d26-f9f4c8a4f068
+		summarizeBy: none
+		sourceColumn: custom_or_omitted_break_pct
+
+	partition audit_core_line_tag_coverage = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/audit_core_line_tag_coverage.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"line_label", "primary_us_gaap_tag", "primary_std_pct", "any_std_pct", "custom_or_omitted_break_pct"}),
+					Typed = Table.TransformColumnTypes(Selected, {
+						{"line_label", type text},
+						{"primary_us_gaap_tag", type text},
+						{"primary_std_pct", type number},
+						{"any_std_pct", type number},
+						{"custom_or_omitted_break_pct", type number}
+					}, "en-US")
+				in
+					Typed
+

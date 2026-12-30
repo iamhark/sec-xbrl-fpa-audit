@@ -1,0 +1,265 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "6de6478a2b255e6ebfc4",
+  "position": {
+    "x": 16,
+    "y": 422,
+    "z": 400,
+    "height": 282,
+    "width": 1248,
+    "tabOrder": 400
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_fiscal_period"
+                    }
+                  },
+                  "Property": "calendarized_fy"
+                }
+              },
+              "queryRef": "dim_fiscal_period.calendarized_fy",
+              "nativeQueryRef": "calendarized_fy"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "Total Revenue ($M)"
+                }
+              },
+              "queryRef": "fact_financials_annual.Total Revenue ($M)",
+              "nativeQueryRef": "total_revenue_m"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "Gross Margin %"
+                }
+              },
+              "queryRef": "fact_financials_annual.Gross Margin %",
+              "nativeQueryRef": "wtd_gross_margin_pct"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "Total EBITDA ($M)"
+                }
+              },
+              "queryRef": "fact_financials_annual.Total EBITDA ($M)",
+              "nativeQueryRef": "total_ebitda_m"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "EBITDA Margin %"
+                }
+              },
+              "queryRef": "fact_financials_annual.EBITDA Margin %",
+              "nativeQueryRef": "wtd_ebitda_margin_pct"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "Total FCF ($M)"
+                }
+              },
+              "queryRef": "fact_financials_annual.Total FCF ($M)",
+              "nativeQueryRef": "total_fcf_m"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "FCF Conversion %"
+                }
+              },
+              "queryRef": "fact_financials_annual.FCF Conversion %",
+              "nativeQueryRef": "fcf_conversion_pct"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_financials_annual"
+                    }
+                  },
+                  "Property": "Avg CCC (Days)"
+                }
+              },
+              "queryRef": "fact_financials_annual.Avg CCC (Days)",
+              "nativeQueryRef": "avg_ccc_days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "audit_xbrl_custom_tags"
+                    }
+                  },
+                  "Property": "Custom Tag Rate %"
+                }
+              },
+              "queryRef": "audit_xbrl_custom_tags.Custom Tag Rate %",
+              "nativeQueryRef": "custom_tag_rate_pct"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SQL-to-DAX Tie-Out Export Table (Export CSV -> powerbi/dax_export_tieout.csv -> Verify 0.00% Variance)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SQL-to-DAX Tie-Out Export Table (Export CSV -> powerbi/dax_export_tieout.csv -> Verify 0.00% Variance)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "6D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

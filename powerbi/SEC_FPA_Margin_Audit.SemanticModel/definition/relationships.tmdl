@@ -1,0 +1,16 @@
+relationship 4f54d557-dc30-5037-ba52-ec90f9aafb1f
+	fromColumn: fact_financials_annual.ticker
+	toColumn: dim_company.ticker
+
+relationship 377af65c-253a-5b94-882f-7d3dc9712e89
+	fromColumn: fact_financials_annual.period_key
+	toColumn: dim_fiscal_period.period_key
+
+relationship cbb94d6c-12c0-563f-b27c-90e6dd8964a9
+	fromColumn: audit_xbrl_custom_tags.ticker
+	toColumn: dim_company.ticker
+
+relationship 5a1c8cc6-dd21-59e2-a300-50013c147852
+	fromColumn: audit_xbrl_custom_tags.period_key
+	toColumn: dim_fiscal_period.period_key
+

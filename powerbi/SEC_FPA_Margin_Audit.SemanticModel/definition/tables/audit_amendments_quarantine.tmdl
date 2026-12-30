@@ -1,0 +1,80 @@
+table audit_amendments_quarantine
+	lineageTag: d8ed16ce-42e1-40b6-a24a-96b74f40c642
+
+	measure 'Quarantined Restatements' = COUNTROWS(audit_amendments_quarantine)
+		formatString: #,##0
+		lineageTag: 5048c7c5-be4c-4273-ac07-ce1925566f22
+
+	measure 'Cohort Restatements' = CALCULATE(COUNTROWS(audit_amendments_quarantine), audit_amendments_quarantine[in_25_cohort] = TRUE())
+		formatString: #,##0
+		lineageTag: fef09e9b-5d31-4805-a10b-8321bd2bc2dd
+
+	column adsh
+		dataType: string
+		lineageTag: 859b9d55-69e0-4e14-8113-7d17c82c6acf
+		summarizeBy: none
+		sourceColumn: adsh
+
+	column ticker
+		dataType: string
+		lineageTag: 8948b768-00b6-4635-9a0e-994d812cc11a
+		summarizeBy: none
+		sourceColumn: ticker
+
+	column company_name
+		dataType: string
+		lineageTag: f8413b85-bb71-4727-afb1-146132fbcb1e
+		summarizeBy: none
+		sourceColumn: company_name
+
+	column in_25_cohort
+		dataType: boolean
+		lineageTag: 8c5c3069-9d85-4786-beef-81bf30e76fb5
+		summarizeBy: none
+		sourceColumn: in_25_cohort
+
+	column form
+		dataType: string
+		lineageTag: e9b78bc1-8680-4f31-8a53-bd9ca3b9c805
+		summarizeBy: none
+		sourceColumn: form
+
+	column filed_date
+		dataType: string
+		lineageTag: e4595b68-5ef4-4c01-bf37-861dc1a64283
+		summarizeBy: none
+		sourceColumn: filed_date
+
+	column prevrpt
+		dataType: int64
+		formatString: 0
+		lineageTag: bc4a2fbc-6e0e-4076-8ece-2f5dd3e71300
+		summarizeBy: none
+		sourceColumn: prevrpt
+
+	column quarantine_action
+		dataType: string
+		lineageTag: ac8185c1-559b-47e7-95eb-e4da6a87e791
+		summarizeBy: none
+		sourceColumn: quarantine_action
+
+	partition audit_amendments_quarantine = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/audit_amendments_quarantine.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"adsh", "ticker", "company_name", "in_25_cohort", "form", "filed_date", "prevrpt", "quarantine_action"}),
+					Typed = Table.TransformColumnTypes(Selected, {
+						{"adsh", type text},
+						{"ticker", type text},
+						{"company_name", type text},
+						{"in_25_cohort", type logical},
+						{"form", type text},
+						{"filed_date", type text},
+						{"prevrpt", Int64.Type},
+						{"quarantine_action", type text}
+					}, "en-US")
+				in
+					Typed
+

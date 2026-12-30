@@ -1,0 +1,7 @@
+period_key,calendarized_fy,fy_label,period_anchor_date,in_analysis_window
+202004,2020,FY2020,2020-12-31,False
+202104,2021,FY2021,2021-12-31,True
+202204,2022,FY2022,2022-12-31,True
+202304,2023,FY2023,2023-12-31,True
+202404,2024,FY2024,2024-12-31,True
+202504,2025,FY2025,2025-12-31,True

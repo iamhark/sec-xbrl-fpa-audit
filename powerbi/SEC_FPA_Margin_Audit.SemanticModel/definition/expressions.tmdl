@@ -1,0 +1,5 @@
+expression SEC_WarehouseFolder = "<LOCAL_REPO_PATH>/data/warehouse" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 2862a3ca-edd0-45c3-bd5f-dc6085e6d4fc
+
+	annotation PBI_ResultType = Text
+

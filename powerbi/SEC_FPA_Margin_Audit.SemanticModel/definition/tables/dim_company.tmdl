@@ -1,0 +1,75 @@
+table dim_company
+	lineageTag: e7683820-d1aa-4e70-8534-13064d5fa461
+
+	column cik
+		dataType: int64
+		formatString: 0
+		lineageTag: 0411d2a0-83e2-4867-a65a-45b5beb96a9c
+		summarizeBy: none
+		sourceColumn: cik
+
+	column ticker
+		dataType: string
+		isKey
+		lineageTag: 4aecac6f-acbe-4ab5-bae1-4470344a384c
+		summarizeBy: none
+		sourceColumn: ticker
+
+	column short_name
+		dataType: string
+		lineageTag: bcf08763-7b5d-49ae-b6cc-d1dc50baf613
+		summarizeBy: none
+		sourceColumn: short_name
+
+	column sec_title
+		dataType: string
+		lineageTag: 9d6e7c3d-7006-4aec-a16b-2d3195f78742
+		summarizeBy: none
+		sourceColumn: sec_title
+
+	column subsector
+		dataType: string
+		lineageTag: a563a313-1582-4884-b5ea-63f21cb2b94e
+		summarizeBy: none
+		sourceColumn: subsector
+
+	column sic
+		dataType: int64
+		formatString: 0
+		lineageTag: f164a24a-04f2-4e3f-a66e-0bb888711e30
+		summarizeBy: none
+		sourceColumn: sic
+
+	column is_focal
+		dataType: boolean
+		lineageTag: a3abf245-5dc3-4ad2-95a6-a0ced5685599
+		summarizeBy: none
+		sourceColumn: is_focal
+
+	column cohort_custom_tag_rate_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: ab5a2038-c227-4c36-9df0-4a8d53f733a0
+		summarizeBy: none
+		sourceColumn: cohort_custom_tag_rate_pct
+
+	partition dim_company = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(SEC_WarehouseFolder & "/dim_company.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					Selected = Table.SelectColumns(Headers, {"cik", "ticker", "short_name", "sec_title", "subsector", "sic", "is_focal", "cohort_custom_tag_rate_pct"}),
+					Typed = Table.TransformColumnTypes(Selected, {
+						{"cik", Int64.Type},
+						{"ticker", type text},
+						{"short_name", type text},
+						{"sec_title", type text},
+						{"subsector", type text},
+						{"sic", Int64.Type},
+						{"is_focal", type logical},
+						{"cohort_custom_tag_rate_pct", type number}
+					}, "en-US")
+				in
+					Typed
+

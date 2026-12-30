@@ -1,0 +1,9 @@
+line_key,line_label,primary_us_gaap_tag,company_years_n,primary_std_n,alt_std_n,custom_ext_n,derived_fallback_n,missing_n,primary_std_pct,any_std_pct,custom_or_omitted_break_pct
+revenue,Revenue,RevenueFromContractWithCustomerExcludingAssessedTax,125,70,55,0,0,0,56.0,100.0,0.0
+cogs,Cost of Revenue (COGS),CostOfGoodsAndServicesSold,125,95,28,2,0,0,76.0,98.4,1.6
+gross_profit_reported,Gross Profit (Face Tag),GrossProfit,125,65,0,0,60,0,52.0,52.0,48.0
+ebit,Operating Income (EBIT),OperatingIncomeLoss,125,114,0,0,10,1,91.2,91.2,8.8
+da,Depreciation & Amortization,DepreciationDepletionAndAmortization,125,100,25,0,0,0,80.0,100.0,0.0
+net_income,Net Income,NetIncomeLoss,125,121,2,0,0,2,96.8,98.4,1.6
+cfo,Operating Cash Flow (CFO),NetCashProvidedByUsedInOperatingActivities,125,123,2,0,0,0,98.4,100.0,0.0
+capex,Capital Expenditures (CapEx),PaymentsToAcquirePropertyPlantAndEquipment,125,95,30,0,0,0,76.0,100.0,0.0

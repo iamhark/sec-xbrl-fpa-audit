@@ -1,0 +1,34 @@
+{
+  "sic_division": "Division G: Retail Trade (SIC 5200-5999)",
+  "division_10k_custom_lines": 11374,
+  "division_10k_total_lines": 139424,
+  "division_10k_custom_rate_pct": 8.16,
+  "cohort_25_custom_lines": 606,
+  "cohort_25_total_lines": 13173,
+  "cohort_25_custom_rate_pct": 4.6,
+  "sec_dera_aug2026_sic_benchmark_low_pct": 7.89,
+  "sec_dera_aug2026_sic_benchmark_high_pct": 22.77,
+  "sec_dera_aug2026_filer_status_low_pct": 8.9,
+  "sec_dera_aug2026_filer_status_high_pct": 18.19,
+  "division_by_filer_status": {
+    "1-LAF": {
+      "custom_lines": 4054,
+      "total_lines": 63630,
+      "custom_rate_pct": 6.37
+    },
+    "2-ACC": {
+      "custom_lines": 2163,
+      "total_lines": 30868,
+      "custom_rate_pct": 7.01
+    },
+    "4-NON": {
+      "custom_lines": 5157,
+      "total_lines": 44926,
+      "custom_rate_pct": 11.48
+    }
+  },
+  "division_amendments_total": 195,
+  "cohort_amendments_total": 2,
+  "derived_q4_rows": 106,
+  "standalone_q1_q3_rows": 444
+}

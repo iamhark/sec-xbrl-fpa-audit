@@ -1,0 +1,1275 @@
+{
+  "revenue": [
+    {
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "tickers_n": 18,
+      "facts_n": 318,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "Revenues",
+      "tickers_n": 9,
+      "facts_n": 146,
+      "tickers": [
+        "ANF",
+        "AZO",
+        "BURL",
+        "DLTR",
+        "GAP",
+        "M",
+        "TSCO",
+        "ULTA",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "GainLossOnSalesOfAssetsAndAssetImpairmentCharges",
+      "tickers_n": 4,
+      "facts_n": 69,
+      "tickers": [
+        "AAP",
+        "LOW",
+        "TJX",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "CostOfRevenue",
+      "tickers_n": 4,
+      "facts_n": 57,
+      "tickers": [
+        "HD",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+      "tickers_n": 2,
+      "facts_n": 36,
+      "tickers": [
+        "BBY",
+        "TJX"
+      ]
+    },
+    {
+      "tag": "IncreaseDecreaseInDeferredRevenue",
+      "tickers_n": 2,
+      "facts_n": 36,
+      "tickers": [
+        "HD",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "OtherComprehensiveIncomeLossAvailableForSaleSecuritiesAdjustmentNetOfTax",
+      "tickers_n": 2,
+      "facts_n": 33,
+      "tickers": [
+        "AMZN",
+        "AZO"
+      ]
+    },
+    {
+      "tag": "InterestRevenueExpenseNet",
+      "tickers_n": 2,
+      "facts_n": 30,
+      "tickers": [
+        "LOW",
+        "TJX"
+      ]
+    }
+  ],
+  "cogs": [
+    {
+      "tag": "CostOfGoodsAndServicesSold",
+      "tickers_n": 19,
+      "facts_n": 333,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO"
+      ]
+    },
+    {
+      "tag": "CostOfRevenue",
+      "tickers_n": 4,
+      "facts_n": 57,
+      "tickers": [
+        "HD",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+      "tickers_n": 2,
+      "facts_n": 36,
+      "tickers": [
+        "ANF",
+        "KR"
+      ]
+    },
+    {
+      "tag": "CostOfGoodsSoldAndOccupancyExpenses",
+      "tickers_n": 1,
+      "facts_n": 15,
+      "tickers": [
+        "WSM"
+      ]
+    }
+  ],
+  "gross_profit": [
+    {
+      "tag": "GrossProfit",
+      "tickers_n": 15,
+      "facts_n": 234,
+      "tickers": [
+        "AAP",
+        "ANF",
+        "AZO",
+        "BBY",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "LOW",
+        "ORLY",
+        "TSCO",
+        "ULTA",
+        "WSM"
+      ]
+    }
+  ],
+  "ebit": [
+    {
+      "tag": "OperatingIncomeLoss",
+      "tickers_n": 23,
+      "facts_n": 393,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    }
+  ],
+  "da": [
+    {
+      "tag": "DepreciationDepletionAndAmortization",
+      "tickers_n": 20,
+      "facts_n": 336,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DLTR",
+        "FIVE",
+        "HD",
+        "KR",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "DepreciationAndAmortization",
+      "tickers_n": 9,
+      "facts_n": 157,
+      "tickers": [
+        "ANF",
+        "DKS",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KSS",
+        "LOW",
+        "TGT",
+        "TSCO"
+      ]
+    },
+    {
+      "tag": "AmortizationOfFinancingCostsAndDiscounts",
+      "tickers_n": 5,
+      "facts_n": 78,
+      "tickers": [
+        "AZO",
+        "DKS",
+        "DLTR",
+        "M",
+        "ORLY"
+      ]
+    },
+    {
+      "tag": "OperatingLeaseRightOfUseAssetAmortizationExpense",
+      "tickers_n": 3,
+      "facts_n": 27,
+      "tickers": [
+        "KR",
+        "LOW",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+      "tickers_n": 2,
+      "facts_n": 36,
+      "tickers": [
+        "ANF",
+        "KR"
+      ]
+    },
+    {
+      "tag": "AmortizationOfFinancingCosts",
+      "tickers_n": 2,
+      "facts_n": 33,
+      "tickers": [
+        "BURL",
+        "GAP"
+      ]
+    },
+    {
+      "tag": "AccretionAmortizationOfDiscountsAndPremiumsInvestments",
+      "tickers_n": 1,
+      "facts_n": 18,
+      "tickers": [
+        "BURL"
+      ]
+    },
+    {
+      "tag": "DepreciationAmortizationAndAccretionNet",
+      "tickers_n": 1,
+      "facts_n": 18,
+      "tickers": [
+        "WMT"
+      ]
+    }
+  ],
+  "net_income": [
+    {
+      "tag": "NetIncomeLoss",
+      "tickers_n": 25,
+      "facts_n": 392,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "ProfitLoss",
+      "tickers_n": 12,
+      "facts_n": 201,
+      "tickers": [
+        "ANF",
+        "AZO",
+        "BURL",
+        "COST",
+        "DG",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "NetIncomeLossAttributableToNoncontrollingInterest",
+      "tickers_n": 4,
+      "facts_n": 51,
+      "tickers": [
+        "COST",
+        "KR",
+        "M",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "NetIncomeLossIncludingPortionAttributableToNonredeemableNoncontrollingInterest",
+      "tickers_n": 2,
+      "facts_n": 24,
+      "tickers": [
+        "M",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "NetIncomeLossAvailableToCommonStockholdersBasic",
+      "tickers_n": 2,
+      "facts_n": 21,
+      "tickers": [
+        "DKS",
+        "TGT"
+      ]
+    },
+    {
+      "tag": "NetIncomeLossAttributableToNonredeemableNoncontrollingInterest",
+      "tickers_n": 1,
+      "facts_n": 9,
+      "tickers": [
+        "WMT"
+      ]
+    }
+  ],
+  "cfo": [
+    {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "tickers_n": 25,
+      "facts_n": 435,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+      "tickers_n": 3,
+      "facts_n": 18,
+      "tickers": [
+        "AAP",
+        "DLTR",
+        "TGT"
+      ]
+    }
+  ],
+  "capex": [
+    {
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "tickers_n": 19,
+      "facts_n": 333,
+      "tickers": [
+        "AAP",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DKS",
+        "FIVE",
+        "GAP",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "PaymentsToAcquireProductiveAssets",
+      "tickers_n": 6,
+      "facts_n": 108,
+      "tickers": [
+        "AMZN",
+        "DG",
+        "DLTR",
+        "HD",
+        "KR",
+        "KSS"
+      ]
+    }
+  ],
+  "cash": [
+    {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "tickers_n": 23,
+      "facts_n": 302,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "RestrictedCashAndCashEquivalents",
+      "tickers_n": 1,
+      "facts_n": 18,
+      "tickers": [
+        "M"
+      ]
+    },
+    {
+      "tag": "RestrictedCashAndCashEquivalentsAtCarryingValue",
+      "tickers_n": 1,
+      "facts_n": 8,
+      "tickers": [
+        "BURL"
+      ]
+    }
+  ],
+  "ar": [
+    {
+      "tag": "ReceivablesNetCurrent",
+      "tickers_n": 10,
+      "facts_n": 102,
+      "tickers": [
+        "ANF",
+        "BBY",
+        "COST",
+        "KR",
+        "LOW",
+        "M",
+        "ROST",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "AccountsReceivableNetCurrent",
+      "tickers_n": 7,
+      "facts_n": 80,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "AZO",
+        "BURL",
+        "HD",
+        "ORLY",
+        "TJX"
+      ]
+    },
+    {
+      "tag": "IncomeTaxesReceivable",
+      "tickers_n": 4,
+      "facts_n": 40,
+      "tickers": [
+        "DG",
+        "DKS",
+        "M",
+        "TJX"
+      ]
+    },
+    {
+      "tag": "AllowanceForDoubtfulAccountsReceivableCurrent",
+      "tickers_n": 2,
+      "facts_n": 24,
+      "tickers": [
+        "BURL",
+        "ORLY"
+      ]
+    },
+    {
+      "tag": "AccountsNotesAndLoansReceivableNetCurrent",
+      "tickers_n": 2,
+      "facts_n": 18,
+      "tickers": [
+        "DKS",
+        "M"
+      ]
+    },
+    {
+      "tag": "NontradeReceivablesCurrent",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "ORLY"
+      ]
+    },
+    {
+      "tag": "IncomeTaxReceivable",
+      "tickers_n": 1,
+      "facts_n": 10,
+      "tickers": [
+        "TSCO"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "tag": "InventoryNet",
+      "tickers_n": 20,
+      "facts_n": 238,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "FIVE",
+        "HD",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "InventoryFinishedGoodsNetOfReserves",
+      "tickers_n": 2,
+      "facts_n": 22,
+      "tickers": [
+        "AZO",
+        "GAP"
+      ]
+    },
+    {
+      "tag": "RetailRelatedInventoryMerchandise",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "DLTR"
+      ]
+    },
+    {
+      "tag": "InventoryFinishedGoods",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "ULTA"
+      ]
+    },
+    {
+      "tag": "InventoryLIFOReserve",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "KR"
+      ]
+    },
+    {
+      "tag": "FIFOInventoryAmount",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "KR"
+      ]
+    }
+  ],
+  "ap": [
+    {
+      "tag": "AccountsPayableCurrent",
+      "tickers_n": 25,
+      "facts_n": 286,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "AccountsPayableTradeCurrent",
+      "tickers_n": 1,
+      "facts_n": 8,
+      "tickers": [
+        "KR"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "tag": "Assets",
+      "tickers_n": 25,
+      "facts_n": 328,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "OtherAssetsNoncurrent",
+      "tickers_n": 25,
+      "facts_n": 294,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "AssetsCurrent",
+      "tickers_n": 25,
+      "facts_n": 294,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "OtherAssetsCurrent",
+      "tickers_n": 14,
+      "facts_n": 160,
+      "tickers": [
+        "AAP",
+        "ANF",
+        "AZO",
+        "BBY",
+        "COST",
+        "DLTR",
+        "GAP",
+        "HD",
+        "KSS",
+        "LOW",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+      "tickers_n": 10,
+      "facts_n": 110,
+      "tickers": [
+        "BURL",
+        "DG",
+        "DKS",
+        "FIVE",
+        "KR",
+        "ROST",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "IntangibleAssetsNetExcludingGoodwill",
+      "tickers_n": 7,
+      "facts_n": 64,
+      "tickers": [
+        "AAP",
+        "DG",
+        "DKS",
+        "HD",
+        "KR",
+        "LOW",
+        "M"
+      ]
+    },
+    {
+      "tag": "DeferredIncomeTaxAssetsNet",
+      "tickers_n": 6,
+      "facts_n": 71,
+      "tickers": [
+        "AZO",
+        "DKS",
+        "DLTR",
+        "LOW",
+        "TJX",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent",
+      "tickers_n": 2,
+      "facts_n": 6,
+      "tickers": [
+        "AAP",
+        "DLTR"
+      ]
+    }
+  ],
+  "liabilities": [
+    {
+      "tag": "LiabilitiesCurrent",
+      "tickers_n": 25,
+      "facts_n": 294,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "LiabilitiesAndStockholdersEquity",
+      "tickers_n": 25,
+      "facts_n": 294,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "OtherLiabilitiesNoncurrent",
+      "tickers_n": 23,
+      "facts_n": 270,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "AccruedLiabilitiesCurrent",
+      "tickers_n": 18,
+      "facts_n": 210,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "COST",
+        "DG",
+        "DKS",
+        "FIVE",
+        "GAP",
+        "KSS",
+        "M",
+        "ROST",
+        "TGT",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "DeferredIncomeTaxLiabilitiesNet",
+      "tickers_n": 17,
+      "facts_n": 188,
+      "tickers": [
+        "AAP",
+        "AZO",
+        "BURL",
+        "DG",
+        "DLTR",
+        "FIVE",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA"
+      ]
+    },
+    {
+      "tag": "Liabilities",
+      "tickers_n": 11,
+      "facts_n": 116,
+      "tickers": [
+        "AAP",
+        "COST",
+        "DG",
+        "DLTR",
+        "FIVE",
+        "HD",
+        "KR",
+        "LOW",
+        "TSCO",
+        "ULTA",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "OtherLiabilitiesCurrent",
+      "tickers_n": 8,
+      "facts_n": 92,
+      "tickers": [
+        "AAP",
+        "BURL",
+        "COST",
+        "DLTR",
+        "KR",
+        "LOW",
+        "ORLY",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "EmployeeRelatedLiabilitiesCurrent",
+      "tickers_n": 7,
+      "facts_n": 82,
+      "tickers": [
+        "BBY",
+        "COST",
+        "FIVE",
+        "HD",
+        "LOW",
+        "ROST",
+        "TSCO"
+      ]
+    }
+  ],
+  "equity": [
+    {
+      "tag": "StockholdersEquity",
+      "tickers_n": 25,
+      "facts_n": 498,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "LiabilitiesAndStockholdersEquity",
+      "tickers_n": 25,
+      "facts_n": 294,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "BURL",
+        "COST",
+        "DG",
+        "DKS",
+        "DLTR",
+        "FIVE",
+        "GAP",
+        "HD",
+        "KR",
+        "KSS",
+        "LOW",
+        "M",
+        "ORLY",
+        "ROST",
+        "TGT",
+        "TJX",
+        "TSCO",
+        "ULTA",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+      "tickers_n": 8,
+      "facts_n": 153,
+      "tickers": [
+        "ANF",
+        "AZO",
+        "BBY",
+        "COST",
+        "KR",
+        "LOW",
+        "M",
+        "WMT"
+      ]
+    }
+  ],
+  "debt": [
+    {
+      "tag": "LongTermDebtNoncurrent",
+      "tickers_n": 14,
+      "facts_n": 158,
+      "tickers": [
+        "AAP",
+        "AMZN",
+        "ANF",
+        "AZO",
+        "BBY",
+        "COST",
+        "DLTR",
+        "GAP",
+        "KSS",
+        "ORLY",
+        "ROST",
+        "TJX",
+        "TSCO",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "LongTermDebtCurrent",
+      "tickers_n": 9,
+      "facts_n": 67,
+      "tickers": [
+        "AAP",
+        "BBY",
+        "COST",
+        "DLTR",
+        "KSS",
+        "ROST",
+        "TJX",
+        "WMT",
+        "WSM"
+      ]
+    },
+    {
+      "tag": "LongTermDebtAndCapitalLeaseObligations",
+      "tickers_n": 7,
+      "facts_n": 70,
+      "tickers": [
+        "BBY",
+        "BURL",
+        "DG",
+        "HD",
+        "LOW",
+        "M",
+        "TGT"
+      ]
+    },
+    {
+      "tag": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "tickers_n": 6,
+      "facts_n": 55,
+      "tickers": [
+        "BBY",
+        "BURL",
+        "DG",
+        "HD",
+        "LOW",
+        "TGT"
+      ]
+    },
+    {
+      "tag": "ShortTermBorrowings",
+      "tickers_n": 4,
+      "facts_n": 21,
+      "tickers": [
+        "BBY",
+        "LOW",
+        "ULTA",
+        "WMT"
+      ]
+    },
+    {
+      "tag": "LongTermDebtAndFinanceLease",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "KR"
+      ]
+    },
+    {
+      "tag": "LongTermDebtAndFinanceLeaseCurrent",
+      "tickers_n": 1,
+      "facts_n": 12,
+      "tickers": [
+        "KR"
+      ]
+    },
+    {
+      "tag": "DebtCurrent",
+      "tickers_n": 1,
+      "facts_n": 8,
+      "tickers": [
+        "M"
+      ]
+    }
+  ]
+}
